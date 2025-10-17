@@ -65,7 +65,7 @@ end
 
 //parity state
 parity : begin 
-tx <= P;
+tx <= P; 
 if(tx_enb) state <= stop;
 else state <= parity;
 end

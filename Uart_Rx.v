@@ -47,7 +47,17 @@ state <= data;
 else begin 
 index <= 0;
 state <= parity ;
-else
+end
+else state <= data;
+end
+
+//parity state
+parity : begin
+p<=Rx; //parity bit
+busy <= 1'b1;
+if(tx_enb) state <= stop;
+else state <= parity;
+end
 
 
 

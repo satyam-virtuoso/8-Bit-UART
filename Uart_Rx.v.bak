@@ -44,7 +44,10 @@ if(tx_enb) begin
 if(index<7)
 index <= index + 1;
 state <= data;
-else  
+else begin 
+index <= 0;
+state <= parity ;
+else
 
 
 

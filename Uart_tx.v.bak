@@ -26,8 +26,8 @@ index <= 0;
 state <= idle;
 end
 
-else 
-begin
+else begin
+//cases of all states 
 case(state)
 //idle state
 idle: begin
