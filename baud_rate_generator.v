@@ -17,3 +17,9 @@ if(rx_counter==325)
 rx_counter=0;
 else 
 rx_counter= rx_counter+1;
+end
+
+assign tx_enb = (tx_counter==0);
+assign tx_enb = (rx_counter==0);
+
+endmodule
