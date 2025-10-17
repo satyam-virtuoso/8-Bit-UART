@@ -55,14 +55,27 @@ end
 parity : begin
 p<=Rx; //parity bit
 busy <= 1'b1;
-if(tx_enb) state <= stop;
-else state <= parity;
+if(tx_enb) 
+state <= stop;
+else
+state <= parity;
+end
+
+//stop state
+stop : begin
+busy <= 1'b0;
+if(tx_enb)
+state <= idle;
+else state <=stop;
+end
+
+default : state <= ideal
+endcase
+end
 end
 
 
-
-
-
+endmodule
 
 
 
