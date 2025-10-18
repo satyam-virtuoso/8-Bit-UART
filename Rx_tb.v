@@ -13,6 +13,7 @@ forever #10 clk=~clk;
 end
 
 initial begin 
+
 clk=0;
 reset=0;
 rx=1;
@@ -20,6 +21,7 @@ rx_enb=0;
 $display("---reset---");
 reset=1;
 #30
+$display("---reception---");
 //start bit
 rx=0; //start bit received
 rx_enb=1;
