@@ -1,4 +1,4 @@
-module Uart_Receiver(clk,reset,rx,rx_enb,busy,data_out,P);
+module Uart_Rx(clk,reset,rx,rx_enb,busy,data_out,P);
 input clk,reset,rx,rx_enb;
 output reg busy,P;
 output reg [7:0]data_out;
@@ -9,7 +9,7 @@ parameter data=3'b010;
 parameter stop=3'b011;
 parameter parity=3'b100;
 
-reg [1:0]state;
+reg [2:0]state;
 reg [2:0]index;
 
 always @(posedge clk or posedge reset) begin
@@ -18,6 +18,7 @@ busy <= 1'b0;
 index <= 0;
 data_out <= 0;
 state <= idle;
+P<=1'b0;
 end
 else begin
 //cases of all states
