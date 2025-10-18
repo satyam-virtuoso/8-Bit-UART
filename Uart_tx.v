@@ -36,9 +36,10 @@ tx <= 1'b1;
 busy <= 1'b0;
 if(wr_en)
 begin
-state <= start;
 data_reg <=data_in;
+state <= start;
 index <= 3'b0;
+busy <= 1'b1;
 end
 else state <= idle;
 end

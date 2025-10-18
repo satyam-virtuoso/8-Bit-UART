@@ -53,7 +53,7 @@ end
 
 // Data state
 data : begin
-tx <= data[index]; //
+tx <= data_reg[index]; //
 if(tx_enb) begin
 if(index < 7)
 begin

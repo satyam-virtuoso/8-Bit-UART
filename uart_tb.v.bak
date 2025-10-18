@@ -1,0 +1,65 @@
+`timescale 1ns/1ps
+
+module uart_tb;
+    reg clk, reset, wr_en;
+    reg [7:0] data_in;
+    wire busyTX, busyRX, P;
+    wire [7:0] data_out;
+
+    // Instantiate top UART module
+    uart_top DUT (
+        .clk(clk),
+        .reset(reset),
+        .data_in(data_in),
+        .wr_en(wr_en),
+        .busyTX(busyTX),
+        .busyRX(busyRX),
+        .data_out(data_out),
+        .P(P)
+    );
+
+    // ? Corrected: 50 MHz clock (20ns period)
+    always #10 clk = ~clk;
+
+    integer i;
+
+    initial begin
+        $display("=== UART TX/RX Test Start ===");
+        clk = 0;
+        reset = 1;
+        wr_en = 0;
+        data_in = 8'b0;
+
+        // Apply reset
+        #100;
+        reset = 0;
+        #100;
+
+        // Send numbers 1?8
+        for (i = 1; i <= 8; i = i + 1) begin
+            @(posedge clk);
+            data_in = i;
+            wr_en = 1;
+            @(posedge clk);
+            wr_en = 0;
+            $display("TX Sent: %0d", i);
+
+            wait(busyTX == 0);
+            wait(busyRX == 0);
+
+            $display("RX Received: %0d", data_out);
+            #50000; // ? Correction: Increased delay for proper reception
+        end
+
+        $display("=== UART TX/RX Test Completed ===");
+        #1000;
+        $stop;
+    end
+
+    initial begin
+        // ? Monitor key signals
+        $monitor("Time=%0t | TX_busy=%b | RX_busy=%b | TX_data=%d | RX_data=%d",
+                 $time, busyTX, busyRX, data_in, data_out);
+    end
+endmodule
+
