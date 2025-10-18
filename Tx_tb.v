@@ -3,7 +3,7 @@ module Tx_tb();
 reg clk,reset,wr_en,tx_enb;
 reg [7:0]data_in;
 wire tx,busy;
-Uart_tx Tx(clk,reset,wr_en,tx_enb,data_in,tx,busy);
+Uart_tx dut(clk,reset,wr_en,tx_enb,data_in,tx,busy);
 
 initial begin
 clk=0;

@@ -1,4 +1,4 @@
-`timescale 1ps/1ps
+`timescale 1ns/1ps
 module Tx_tb();
 reg clk,reset,wr_en,tx_enb;
 reg [7:0]data_in;

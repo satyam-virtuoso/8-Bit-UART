@@ -9,7 +9,7 @@ z2
 cModel Technology
 dC:/intelFPGA_lite/18.0/Risc V Processor
 vbaud_rate_generator
-Z0 !s110 1760798756
+Z0 !s110 1760802714
 !i10b 1
 !s100 8fHIon5oNhRYiSLF=JiPC0
 IcI5E_5jeEHWY@[Pz9@FOK0
@@ -23,20 +23,42 @@ Z3 OV;L;10.5b;63
 r1
 !s85 0
 31
-Z4 !s108 1760798755.000000
+Z4 !s108 1760802714.000000
 !s107 C:/intelFPGA_lite/18.0/UART Protocol/baud_rate_generator.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA_lite/18.0/UART Protocol/baud_rate_generator.v|
 !i113 1
 Z5 o-work work
 Z6 tCvgOpt 0
-vTx_tb
-R0
+vRx_tb
+Z7 !s110 1760802715
 !i10b 1
-!s100 0nOh1OHVTC]f35FlTCl_^3
-I3d[O8eGFbB]PU9i=A=j0h1
+!s100 S?FoV<WaNV=GZ5]]47fQ93
+I0AeCc7W1Eah=^o>XomK=Q2
 R1
 R2
-w1760798751
+w1760802709
+8C:/intelFPGA_lite/18.0/UART Protocol/Rx_tb.v
+FC:/intelFPGA_lite/18.0/UART Protocol/Rx_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1760802715.000000
+!s107 C:/intelFPGA_lite/18.0/UART Protocol/Rx_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA_lite/18.0/UART Protocol/Rx_tb.v|
+!i113 1
+R5
+R6
+n@rx_tb
+vTx_tb
+R7
+!i10b 1
+!s100 U_2mSkz2Gb1ZBIF=ZG20X3
+IGKI?k<z1Uk3W?8SjckAlC2
+R1
+R2
+w1760801099
 8C:/intelFPGA_lite/18.0/UART Protocol/Tx_tb.v
 FC:/intelFPGA_lite/18.0/UART Protocol/Tx_tb.v
 L0 2
@@ -44,7 +66,7 @@ R3
 r1
 !s85 0
 31
-Z7 !s108 1760798756.000000
+R4
 !s107 C:/intelFPGA_lite/18.0/UART Protocol/Tx_tb.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA_lite/18.0/UART Protocol/Tx_tb.v|
 !i113 1
@@ -74,7 +96,7 @@ R5
 R6
 n@uart_@receiver
 vUart_Rx
-Z12 !s110 1760798755
+R0
 !i10b 1
 !s100 C@5jgMYV6Q9o@<k>J@HH=3
 IgO^g`kQb1Q5gi<1V[zQ8X0
@@ -96,7 +118,7 @@ R5
 R6
 n@uart_@rx
 vuart_tb
-R0
+!s110 1760798756
 !i10b 1
 !s100 Od`dgg_2ilH<Xk9Em@zZR3
 I=IhGHOP;aKD7VdmDM:VMW0
@@ -110,7 +132,7 @@ R3
 r1
 !s85 0
 31
-R7
+!s108 1760798756.000000
 !s107 C:/intelFPGA_lite/18.0/UART Protocol/uart_tb.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA_lite/18.0/UART Protocol/uart_tb.v|
 !i113 1
@@ -131,14 +153,14 @@ R3
 r1
 !s85 0
 31
-R7
+R4
 !s107 C:/intelFPGA_lite/18.0/UART Protocol/Uart_top.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA_lite/18.0/UART Protocol/Uart_top.v|
 !i113 1
 R5
 R6
 vUart_tx
-R12
+R0
 !i10b 1
 !s100 E_Ca[81]eCl]Nb0[7HC1O3
 I@<fa[DF8Bf4FUflDnD6N53
